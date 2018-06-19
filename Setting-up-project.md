@@ -18,3 +18,7 @@
 5. Update your database based on entities
 
 `php bin/console doctrine:schema:create`
+
+6. Database feed
+
+`php bin/console doctrine:fixtures:load`
